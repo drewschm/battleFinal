@@ -1,0 +1,15 @@
+{
+  "pokemon": [
+    {"id": 1, "name": "Dewpider", "type": "Water", "hp": 150, "sprite": "../images/dew.png"},
+    {"id": 2, "name": "Phantump", "type": "Grass", "hp": 150, "sprite": "../images/pha.png"},
+    {"id": 3, "name": "Sizzlipede", "type": "Fire", "hp": 150, "sprite": "../images/siz.png"}
+  ],
+  "moves": [
+    {"id": 1, "name": "Bubble Beam", "type": "Water", "power": 50, "accuracy": 60},
+    {"id": 1, "name": "Water Gun", "type": "Water", "power": 70, "accuracy": 80},
+    {"id": 2, "name": "Will-O-Wisp", "type": "Fire", "power": 20, "accuracy": 100},
+    {"id": 2, "name": "Energy Ball", "type": "Grass", "power": 90, "accuracy": 70},
+    {"id": 3, "name": "Will-O-Wisp", "type": "Fire", "power": 20, "accuracy": 100},
+    {"id": 3, "name": "Ember", "type": "Fire", "power": 50, "accuracy": 90}
+]
+}
