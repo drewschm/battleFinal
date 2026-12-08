@@ -1,8 +1,8 @@
 {
   "pokemon": [
-    {"id": 1, "name": "Dewpider", "type": "Water", "hp": 150, "sprite": "../images/dew.png"},
-    {"id": 2, "name": "Phantump", "type": "Grass", "hp": 150, "sprite": "../images/pha.png"},
-    {"id": 3, "name": "Sizzlipede", "type": "Fire", "hp": 150, "sprite": "../images/siz.png"}
+    {"id": 1, "name": "Dewpider", "type": "Water", "hp": 150, "sprite": "./images/dew.png"},
+    {"id": 2, "name": "Phantump", "type": "Grass", "hp": 150, "sprite": "./images/pha.png"},
+    {"id": 3, "name": "Sizzlipede", "type": "Fire", "hp": 150, "sprite": "./images/siz.png"}
   ],
   "moves": [
     {"id": 1, "name": "Bubble Beam", "type": "Water", "power": 50, "accuracy": 60},
